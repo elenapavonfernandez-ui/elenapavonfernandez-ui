@@ -1,39 +1,64 @@
-# 👋 Soy Elena Pavón Fernández
+# Hi, I'm Elena Pavón Fernández 👋
 
-**Data Analyst** | SQL · Python · Power BI · Tableau
+**Data Analyst at a fintech · building toward Analytics Engineering**
+
+I turn messy business data into reliable tables, dashboards and automations people actually use. And I can explain them to anyone.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-elenapavonfernandez-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elenapavonfernandez)
 [![Email](https://img.shields.io/badge/Email-elenapavonfernandez@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:elenapavonfernandez@gmail.com)
+![Location](https://img.shields.io/badge/Based_in-Seville,_Spain-555555?style=flat)
 
 ---
 
-## 🔍 Sobre mí
+## 💼 What I do
 
-Analista de datos con background en **Marketing Digital y Comunicación**. Me especialicé en datos porque quería aplicar mi capacidad analítica en entornos donde el impacto fuera directo y medible.
+I'm a **Data Analyst at Soluciona Mi Deuda**, a fintech specialized in debt restructuring. Day to day:
 
-Combino habilidades técnicas con una visión orientada a negocio y la capacidad de **traducir datos en historias claras** para cualquier audiencia.
+- **SQL every day** to answer business questions and prepare data for reporting
+- **Power BI dashboards in production**, used by the business to make decisions
+- **Python automations** that replace manual, repetitive data work
+- **Salesforce data**: SOQL queries and data migrations
 
-- 🎓 Bootcamp Data Analytics — Adalab (2026)
-- 💼 +2 años analizando métricas de negocio en entorno tech (KPIs, engagement, conversión)
-- 📊 Experiencia con datasets reales en proyectos end-to-end
+## 🧭 Where I'm heading
 
-## 🛠️ Stack técnico
+I enjoy the part of the job that comes *before* the dashboard: designing how data is structured, tested and delivered. So I'm moving toward **Analytics Engineering**, and later Data Engineering.
 
-| Área | Herramientas |
+**Currently learning:** advanced SQL (window functions, CTEs, performance) · dimensional modeling (Kimball) · **dbt**
+
+**Coming next:** a public end-to-end dbt project (sources → staging → marts → tests → docs → dashboard).
+
+## 🛠️ Tech stack
+
+| Area | Tools |
 |---|---|
-| Bases de datos | SQL (MySQL) |
-| Análisis y EDA | Python (Pandas, NumPy, Seaborn, Matplotlib) |
-| Visualización | Power BI · Tableau |
-| Otros | Excel · Git |
+| Databases & querying | SQL (MySQL) · Salesforce SOQL |
+| Programming | Python (Pandas, NumPy, Matplotlib, Seaborn) · APIs |
+| BI & visualization | Power BI · Tableau · Excel |
+| Cloud | AWS (AWS re/Start certified) |
+| Workflow | Git · GitHub |
+| Learning | dbt · DuckDB · data modeling |
 
 ---
 
-## 📂 Proyectos destacados
+## 📂 Featured projects
 
-| Proyecto | Tecnologías | Descripción |
+| Project | Stack | What it shows |
 |---|---|---|
-| [Análisis musical APIs](https://github.com/elenapavonfernandez-ui/analisis-musical-APIs-spotify-lastfm) | Python · SQL · APIs | Extracción y análisis de datos musicales con Spotify y Last.fm |
-| [Rotación de empleados](https://github.com/elenapavonfernandez-ui/analisis-rotacion-empresa-Python-PoweBI) | Python · Power BI | EDA y análisis de causas de rotación empresarial |
-| [Energía solar](https://github.com/elenapavonfernandez-ui/solar-energy-Python) | Python · Pandas · Seaborn | Comparativa de eficiencia entre plantas solares |
-| [Friends - Power BI](https://github.com/elenapavonfernandez-ui/friends-PowerBI) | Power BI | Análisis del éxito de la serie |
-| [Sakila - SQL](https://github.com/elenapavonfernandez-ui/videoclub-sakila-SQL) | SQL | Consultas de análisis sobre base de datos de videoclub |
+| [Employee turnover analysis](https://github.com/elenapavonfernandez-ui/analisis-rotacion-empresa-Python-PoweBI) · *team project* | Python · MySQL · Power BI | End-to-end consulting case: cleaning, SQL database, dashboard and HR recommendations. Found a segment of high performers with a 31.8% attrition rate |
+| [Music analysis with APIs](https://github.com/elenapavonfernandez-ui/analisis-musical-APIs-spotify-lastfm) · *team project* | Python · SQL · REST APIs | Data extraction from the Spotify and Last.fm APIs into a relational database (ERD design) to analyze 2000–2005 song popularity |
+| [Solar energy efficiency](https://github.com/elenapavonfernandez-ui/solar-energy-Python) | Python · Pandas · Seaborn | Time-series cleaning and merge of generation + sensor data to compare two plants and spot inverter inefficiencies |
+| [Sakila video store](https://github.com/elenapavonfernandez-ui/videoclub-sakila-SQL) | SQL (MySQL) | Analytical queries with multi-table joins, subqueries and aggregations |
+
+**More:** [The Simpsons audience analysis (Tableau)](https://github.com/elenapavonfernandez-ui/los-simpson-Tableau) · [Friends (Power BI)](https://github.com/elenapavonfernandez-ui/friends-PowerBI) · [Customer flight analysis (Python)](https://github.com/elenapavonfernandez-ui/customer-flight-analysis-Python)
+
+---
+
+## 📰 Background
+
+Before data, I worked in **journalism** (radio and TV) and spent **2 years in digital marketing** at a tech startup. That's where I learned to work with KPIs, and to tell a clear story with numbers.
+
+- 🎓 Data Analytics Bootcamp · Adalab
+- ☁️ AWS re/Start · certified
+- 📚 BA in Journalism · Universidad de Sevilla (Erasmus at Audencia SciencesCom, Nantes)
+
+**Languages:** Spanish (native) · English (professional)
