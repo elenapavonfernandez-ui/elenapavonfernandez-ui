@@ -49,7 +49,7 @@ I enjoy the part of the job that comes *before* the dashboard: designing how dat
 | [Solar energy efficiency](https://github.com/elenapavonfernandez-ui/solar-energy-Python) | Python · Pandas · Seaborn | Time-series cleaning and merge of generation + sensor data to compare two plants and spot inverter inefficiencies |
 | [Sakila video store](https://github.com/elenapavonfernandez-ui/videoclub-sakila-SQL) | SQL (MySQL) | Analytical queries with multi-table joins, subqueries and aggregations |
 
-**More:** [The Simpsons audience analysis (Tableau)](https://github.com/elenapavonfernandez-ui/los-simpson-Tableau) · [Friends (Power BI)](https://github.com/elenapavonfernandez-ui/friends-PowerBI) · [Customer flight analysis (Python)](https://github.com/elenapavonfernandez-ui/customer-flight-analysis-Python)
+**More:** [The Simpsons analysis (Tableau, team project)](https://github.com/elenapavonfernandez-ui/los-simpson-Tableau) · [Friends dashboard (Power BI, team project)](https://github.com/elenapavonfernandez-ui/friends-PowerBI) · [Airline loyalty analysis (Python)](https://github.com/elenapavonfernandez-ui/customer-flight-analysis-Python)
 
 ---
 
